@@ -1,0 +1,34 @@
+MultiTask GRU - 4-Class Exercise Evaluation
+=======================================================
+
+Total sequences: 4609
+Training sequences: 3688
+Validation sequences: 921
+Split: 80/20 sequence-level held-out validation
+Random seed: 42
+
+Accuracy: 100.0000%
+Macro Precision: 1.0000
+Macro Recall: 1.0000
+Macro F1-score: 1.0000
+
+Classification Report
+=======================================================
+                precision    recall  f1-score   support
+
+    Bicep Curl     1.0000    1.0000    1.0000       327
+Shoulder Press     1.0000    1.0000    1.0000       380
+       Push-Up     1.0000    1.0000    1.0000        48
+         Squat     1.0000    1.0000    1.0000       166
+
+      accuracy                         1.0000       921
+     macro avg     1.0000    1.0000    1.0000       921
+  weighted avg     1.0000    1.0000    1.0000       921
+
+
+Confusion Matrix
+=======================================================
+[[327   0   0   0]
+ [  0 380   0   0]
+ [  0   0  48   0]
+ [  0   0   0 166]]
